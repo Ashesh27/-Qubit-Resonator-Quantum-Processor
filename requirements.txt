@@ -1,0 +1,7 @@
+numpy>=2.0
+scipy>=1.14
+matplotlib>=3.9
+stim>=1.14
+qutip>=5.0
+jupyter>=1.0
+nbconvert>=7.0
