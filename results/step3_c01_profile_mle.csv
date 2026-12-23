@@ -1,0 +1,6 @@
+false_positive_floor_shift,profile_floor_min,profile_floor_max,profile_method,profile_iterations,shots_per_condition,repetitions_per_hypothesis,fixed_macro_accuracy,profiled_macro_accuracy,fixed_baseline_accuracy,profiled_baseline_accuracy,fixed_readout_accuracy,profiled_readout_accuracy,fixed_move_accuracy,profiled_move_accuracy,fixed_residual_accuracy,profiled_residual_accuracy,fixed_background_accuracy,profiled_background_accuracy,profiled_floor_bias,profiled_floor_rmse
+0.0,0.0,0.05,continuous concave-likelihood bisection,35,500,500,0.9836,0.9796,0.96,0.96,0.994,0.992,1.0,0.998,0.968,0.968,0.996,0.98,0.00042766437936399607,0.0007900712809384051
+0.005,0.0,0.05,continuous concave-likelihood bisection,35,500,500,0.7864,0.9736,0.596,0.962,0.446,0.974,0.996,0.988,0.894,0.974,1.0,0.97,2.864147928659833e-05,0.0013843457013118189
+0.01,0.0,0.05,continuous concave-likelihood bisection,35,500,500,0.4072,0.9584,0.01,0.944,0.006,0.966,0.884,0.978,0.136,0.95,1.0,0.954,2.725521681422915e-05,0.0016585212272350906
+0.02,0.0,0.05,continuous concave-likelihood bisection,35,500,500,0.22519999999999998,0.946,0.0,0.924,0.0,0.954,0.126,0.958,0.0,0.962,1.0,0.932,2.982728556613655e-05,0.002039759859245146
+0.03,0.0,0.05,continuous concave-likelihood bisection,35,500,500,0.2008,0.918,0.0,0.898,0.0,0.874,0.004,0.948,0.0,0.966,1.0,0.904,-1.7644283712723595e-05,0.0025255631996231875

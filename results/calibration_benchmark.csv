@@ -1,0 +1,8 @@
+scenario,method,success_25,med_evals_20pct,med_final_ratio
+static,Grid scan (shuffled 3^4),0,inf,1.2616012121221216
+static,Coordinate descent,16,22.0,1.0804913552119582
+static,Constrained BO (cEI),23,29.0,1.0946570036657286
+drift_jump,Grid scan (post-jump),0,inf,1.9212399863458698
+drift_jump,Coord. descent (re-span),6,inf,1.4003548399277448
+drift_jump,BO frozen (all history),15,22.0,1.15259032479315
+drift_jump,BO sliding window (W=20),19,21.0,1.1562094472005435

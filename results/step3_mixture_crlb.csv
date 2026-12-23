@@ -1,0 +1,6 @@
+parameter,unit,nominal_value,local_crlb_sigma,shots_per_condition,condition_count,fisher_rank,fisher_condition_number,parameter_count
+lambda_ro,per readout,0.01,0.003186653866763456,1000,18,5,25.566245112238292,5
+lambda_move,per pulse,0.01,0.001942901415245283,1000,18,5,25.566245112238292,5
+p1_res,probability,0.02,0.004366447383057516,1000,18,5,25.566245112238292,5
+lambda_bg,per us,0.01,0.0020212263628401573,1000,18,5,25.566245112238292,5
+c01_floor,probability,0.005,0.0014867229616830416,1000,18,5,25.566245112238292,5

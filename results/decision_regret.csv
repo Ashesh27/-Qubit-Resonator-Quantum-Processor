@@ -1,0 +1,37 @@
+family,action,hypothesis,eta10_pct,regret_pp
+protocol,none,"H_ro (anc=0.04, bg=0.002)",0.47679999999999995,0.5536000000000001
+protocol,none,H_mv pulse-type (bg=0.002),0.7504000000000001,0.14239999999999997
+protocol,none,"H_mix (ro=.02,mv=.01,bg=.005)",0.5272,0.3184
+protocol,none,"H_bg (low anc, bg=0.010)",0.6444,0.11760000000000004
+protocol,anc_only,"H_ro (anc=0.04, bg=0.002)",0.9820000000000001,0.04839999999999989
+protocol,anc_only,H_mv pulse-type (bg=0.002),0.8168,0.07600000000000007
+protocol,anc_only,"H_mix (ro=.02,mv=.01,bg=.005)",0.8099999999999999,0.035600000000000076
+protocol,anc_only,"H_bg (low anc, bg=0.010)",0.7516,0.010399999999999965
+protocol,anc+data,"H_ro (anc=0.04, bg=0.002)",0.9308000000000001,0.09959999999999991
+protocol,anc+data,H_mv pulse-type (bg=0.002),0.746,0.14680000000000004
+protocol,anc+data,"H_mix (ro=.02,mv=.01,bg=.005)",0.7732,0.07240000000000002
+protocol,anc+data,"H_bg (low anc, bg=0.010)",0.6992,0.06279999999999997
+protocol,dump_M2,"H_ro (anc=0.04, bg=0.002)",1.0304,0.0
+protocol,dump_M2,H_mv pulse-type (bg=0.002),0.8928,0.0
+protocol,dump_M2,"H_mix (ro=.02,mv=.01,bg=.005)",0.8456,0.0
+protocol,dump_M2,"H_bg (low anc, bg=0.010)",0.762,0.0
+engineering,none,"H_ro (anc=0.04, bg=0.002)",0.4812,0.4916000000000001
+engineering,none,H_mv pulse-type (bg=0.002),0.8092,0.0928
+engineering,none,"H_mix (ro=.02,mv=.01,bg=.005)",0.5688000000000001,0.2519999999999999
+engineering,none,"H_bg (low anc, bg=0.010)",0.63,0.15879999999999994
+engineering,tune_RO,"H_ro (anc=0.04, bg=0.002)",0.6648000000000001,0.30800000000000005
+engineering,tune_RO,H_mv pulse-type (bg=0.002),0.8092,0.0928
+engineering,tune_RO,"H_mix (ro=.02,mv=.01,bg=.005)",0.6772,0.14359999999999995
+engineering,tune_RO,"H_bg (low anc, bg=0.010)",0.6756,0.11319999999999997
+engineering,tune_MOVE,"H_ro (anc=0.04, bg=0.002)",0.4812,0.4916000000000001
+engineering,tune_MOVE,H_mv pulse-type (bg=0.002),0.902,0.0
+engineering,tune_MOVE,"H_mix (ro=.02,mv=.01,bg=.005)",0.5768,0.244
+engineering,tune_MOVE,"H_bg (low anc, bg=0.010)",0.6712,0.11759999999999993
+engineering,tune_BG,"H_ro (anc=0.04, bg=0.002)",0.4692,0.5036
+engineering,tune_BG,H_mv pulse-type (bg=0.002),0.8215999999999999,0.08040000000000014
+engineering,tune_BG,"H_mix (ro=.02,mv=.01,bg=.005)",0.6224000000000001,0.1983999999999999
+engineering,tune_BG,"H_bg (low anc, bg=0.010)",0.7888,0.0
+engineering,anc_reset,"H_ro (anc=0.04, bg=0.002)",0.9728000000000001,0.0
+engineering,anc_reset,H_mv pulse-type (bg=0.002),0.8243999999999999,0.07760000000000011
+engineering,anc_reset,"H_mix (ro=.02,mv=.01,bg=.005)",0.8208,0.0
+engineering,anc_reset,"H_bg (low anc, bg=0.010)",0.7092,0.0795999999999999
